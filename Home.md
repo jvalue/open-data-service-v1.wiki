@@ -1,6 +1,6 @@
 Welcome to the open-data-service wiki!
 
 ## Using the API
-[Postman](../Postman)
+[Postman](Postman)
 
-[Java client library](../Java-Client-Library)
+[Java client library](Java-Client-Library)
