@@ -1,7 +1,6 @@
 If you just want to give the ODS or CEPS a try and feel like playing around with the API, take a look at [postman](https://www.getpostman.com/), which is an easy way to construct REST requests directly in your browser. You can find an up to date collection of API requests here:
 
-**ODS** https://www.getpostman.com/collections/25d694d4ba21348c5530
-
+**ODS** https://www.getpostman.com/collections/25d694d4ba21348c5530<br>
 **CEPS** https://www.getpostman.com/collections/ca5a4471fe02fe198a06
 
 In order for this collection to work, postman needs to know a couple of things (e.g. passwords, urls, etc.), which can be set by importing a so called _environment_ file that looks like this:
