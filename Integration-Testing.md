@@ -1,0 +1,5 @@
+In order to run all the integration tests you need to have a running instance of the ODS. Take a look at [Building and Deploymnet](https://github.com/jvalue/open-data-service/wiki/Building-and-Deployment) to understand how to build and deploy the ODS. If your local ODS instance is running you can easily start integration testing by using the Gradle wrapper. Type the following command inside the main directory:
+
+    ./gradlew integrationTest
+
+This will execute some integration tests on the running ODS instance.
