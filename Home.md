@@ -2,7 +2,7 @@ Welcome to the JValue Open Data Service wiki!
 
 Please see the sidebar for the existing documentation.
 
-We are currently soliciting suggestions for projects and the roadmap on Google Docs rather than here:
+We are soliciting suggestions for projects and the roadmap on Google Docs rather than here:
 
 https://drive.google.com/open?id=0B7LJZKdwtsyMY1FKdW9BVnc3ZEk
 
